@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LetterWork", "LetterWork\LetterWork.csproj", "{77C58298-84A0-4DE9-B3C5-9272BEFC06A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LetterWorkTests", "LetterWorkTests\LetterWorkTests.csproj", "{C80DE02D-4DFF-4798-8C59-E27AF7C1DD48}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{77C58298-84A0-4DE9-B3C5-9272BEFC06A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77C58298-84A0-4DE9-B3C5-9272BEFC06A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77C58298-84A0-4DE9-B3C5-9272BEFC06A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77C58298-84A0-4DE9-B3C5-9272BEFC06A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C80DE02D-4DFF-4798-8C59-E27AF7C1DD48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C80DE02D-4DFF-4798-8C59-E27AF7C1DD48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C80DE02D-4DFF-4798-8C59-E27AF7C1DD48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C80DE02D-4DFF-4798-8C59-E27AF7C1DD48}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D4B1A5D3-E5BC-4DA6-A505-DB1195469FA2}
+	EndGlobalSection
+EndGlobal
